@@ -1,0 +1,3 @@
+{"vacancy_id":1,"puesto":"gerene","salario":49000.0,"area":"rh","publicado_en":"2026-03-10T19:38:44.331758","origen":"rabbitmq"}
+{"vacancy_id":1,"puesto":"jefe","salario":100000.0,"area":"rh","publicado_en":"2026-03-10T20:13:09.804756","origen":"rabbitmq"}
+{"vacancy_id":2,"puesto":"admin sistemas","salario":1000.0,"area":"sistemas","publicado_en":"2026-03-10T20:15:36.166455","origen":"rabbitmq"}
